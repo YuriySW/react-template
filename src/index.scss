@@ -1,0 +1,7 @@
+@use 'style/fonts';
+$color: tomato;
+
+body {
+  background-color: $color;
+  font-family: Roboto-regular;
+}
